@@ -5,8 +5,3 @@ import {
 }
 
 pkgtype(kind: "executable")
-
-
-
-
-
